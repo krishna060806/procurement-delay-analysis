@@ -25,10 +25,11 @@ An end-to-end Extract, Transform, Load (ETL) and workflow analytics web applicat
 | `category` | Procurement category (`Lab Equipment`, `Software`, `Stationery`, `Maintenance`, `Hardware`) |
 | `status` | Workflow status indicator (`Normal`, `Reopened`, `Pending`) |
 
+## LIVE DEMO 
+procurement-delay-analysis.streamlit.app
+
 ## Running Locally
 ```bash
 pip install streamlit pandas matplotlib
 streamlit run app.py
 
-## LIVE DEMO 
-https://procurement-delay-analysis.streamlit.app
